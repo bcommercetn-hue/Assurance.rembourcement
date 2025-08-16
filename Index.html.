@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assurance & Remboursement – Portail d'information</title>
+  <meta name="description" content="Portail d'information sur un mécanisme d'assurance et de remboursement des fonds de projet. Aucun paiement n'est collecté sur ce site." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#ffffff; --card:#f8fafc; --muted:#475569; --accent:#2563eb; --ok:#0ea5e9; --warn:#f59e0b; --text:#0f172a; }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--accent)}
+    .badge{padding:6px 10px;border:1px solid #cbd5e1;border-radius:999px;font-size:12px;color:var(--muted)}
+    h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 12px;color:var(--accent)}
+    p.lead{color:var(--muted);font-size:clamp(16px,2.2vw,18px);max-width:60ch}
+    .grid{display:grid;grid-template-columns:1fr;gap:20px}
+    @media(min-width:900px){.grid{grid-template-columns:1.1fr .9fr}}
+    .card{background:var(--card);border:1px solid #e2e8f0;border-radius:20px;padding:22px;box-shadow:0 4px 12px rgba(0,0,0,.05)}
+    .card h3{margin:0 0 10px;font-size:20px;color:var(--accent)}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .step{border:1px dashed #cbd5e1;border-radius:16px;padding:14px;background:#fff}
+    .step .n{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;background:#eff6ff;border:1px solid #93c5fd;margin-right:8px;color:var(--accent)}
+    .muted{color:var(--muted)}
+    form{display:grid;gap:12px}
+    input,textarea{width:100%;padding:12px 14px;background:#fff;border:1px solid #cbd5e1;border-radius:12px;color:var(--text)}
+    input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.2)}
+    button{padding:12px 16px;border:0;border-radius:12px;background:linear-gradient(90deg,#1d4ed8,#3b82f6);color:#fff;font-weight:700;cursor:pointer}
+    button:disabled{opacity:.6;cursor:not-allowed}
+    .disclaimer{border-left:4px solid var(--warn);padding:10px 14px;background:#fff7ed;border-radius:12px}
+    footer{margin-top:36px;padding-top:18px;border-top:1px solid #e2e8f0;color:#475569;font-size:14px}
+    .pill{display:inline-block;padding:8px 10px;background:#eff6ff;border:1px solid #93c5fd;border-radius:999px;font-size:12px;color:var(--accent)}
+    .qr-placeholder{display:flex;align-items:center;justify-content:center;height:220px;background:#f1f5f9;border:1px dashed #cbd5e1;border-radius:16px;color:#64748b;text-align:center;padding:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.5 3.5L12 9 8.5 5.5 12 2zm0 6l3.5 3.5L12 15 8.5 11.5 12 8zm0 6l3.5 3.5L12 21l-3.5-3.5L12 14z" fill="#2563eb"/></svg>
+        <strong>Assurance & Remboursement</strong>
+      </div>
+      <span class="badge">Portail d'information</span>
+    </header><section class="grid" aria-labelledby="hero-title">
+  <div class="card">
+    <h1 id="hero-title">Assurance & Remboursement – informations et pré‑inscription</h1>
+    <p class="lead">Ce site explique le concept général d'un mécanisme de protection des fonds pour projets. <strong>Aucun paiement n'est collecté ici</strong>. Si vous êtes intéressé, laissez vos coordonnées et nous vous recontacterons après les vérifications légales et réglementaires nécessaires.</p>
+    <div class="steps" style="margin-top:16px">
+      <div class="step"><span class="n">1</span><strong>Pré‑inscription</strong><br><span class="muted">Les porteurs de projet déposent leurs informations de base.</span></div>
+      <div class="step"><span class="n">2</span><strong>Déclaration du fonds</strong><br><span class="muted">Indication du montant global du fonds du projet et des besoins.</span></div>
+      <div class="step"><span class="n">3</span><strong>Revue de conformité</strong><br><span class="muted">Évaluation juridique (KYC/AML, agréments, conditions de remboursement).</span></div>
+      <div class="step"><span class="n">4</span><strong>Activation</strong><br><span class="muted">Si approuvé, un moyen de paiement conforme est activé avec conditions claires.</span></div>
+    </div>
+  </div>
+
+  <aside class="card" aria-labelledby="status-title">
+    <h3 id="status-title">Statut des paiements</h3>
+    <div class="qr-placeholder" role="img" aria-label="Paiements désactivés">
+      Paiements/QR désactivés jusqu'à la fin des contrôles de conformité.
+    </div>
+    <p class="muted" style="margin-top:10px">Lorsque la conformité sera validée, une solution de paiement réglementée sera intégrée (avec conditions de remboursement clairement définies).</p>
+  </aside>
+</section>
+
+<section class="card" style="margin-top:18px" aria-labelledby="form-title">
+  <h3 id="form-title">Pré‑inscription (intérêt)</h3>
+  <p class="muted">Remplissez ce formulaire pour être recontacté. Les champs marqués « * » sont obligatoires.</p>
+  <form id="interestForm" novalidate>
+    <label>Nom/Organisation*<br>
+      <input type="text" name="name" required placeholder="Votre nom ou celui de votre organisation" />
+    </label>
+    <label>Email*<br>
+      <input type="email" name="email" required placeholder="exemple@domaine.com" />
+    </label>
+    <label>Pays de résidence*<br>
+      <input type="text" name="country" required placeholder="France, Maroc, Canada, …" />
+    </label>
+    <label>Nom du projet*<br>
+      <input type="text" name="project" required placeholder="Nom de votre projet" />
+    </label>
+    <label>Fonds global estimé (€ / $ / autre)*<br>
+      <input type="number" name="fund" required min="0" step="0.01" placeholder="0.00" />
+    </label>
+    <label>Message (facultatif)<br>
+      <textarea name="message" rows="4" placeholder="Décrivez brièvement votre projet et vos besoins"></textarea>
+    </label>
+    <label>
+      <input type="checkbox" id="accept" required /> J'accepte que mes données soient utilisées pour me recontacter concernant ce service.
+    </label>
+    <button type="submit" id="submitBtn">Envoyer ma demande</button>
+    <p id="formMsg" class="muted" role="status" aria-live="polite" style="margin:8px 0 0"></p>
+  </form>
+</section>
+
+<section class="card" style="margin-top:18px" aria-labelledby="legal-title">
+  <h3 id="legal-title">Avertissement important</h3>
+  <div class="disclaimer">
+    <p style="margin:0 0 6px"><strong>Ce site est purement informatif.</strong> Il ne propose ni assurance ni conseil financier et ne collecte aucun dépôt, crypto ou fiat. Toute promesse de remboursement, de garantie ou d'assurance ne sera communiquée qu'après obtention des autorisations réglementaires appropriées et via un prestataire agréé.</p>
+    <p style="margin:8px 0 0" class="muted">Risque : les investissements et projets comportent des risques de perte. Veuillez demander un avis juridique et financier indépendant.</p>
+  </div>
+</section>
+
+<footer>
+  <div>© <span id="year"></span> Assurance & Remboursement — Tous droits réservés</div>
+  <div style="margin-top:6px" class="muted">Contact : <span class="pill">Bcommerce.tn@gmail.com</span></div>
+</footer>
+
+  </div>  <script>
+    const yearEl = document.getElementById('year');
+    yearEl.textContent = new Date().getFullYear();
+
+    const form = document.getElementById('interestForm');
+    const msg = document.getElementById('formMsg');
+    const btn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.reportValidity()) return;
+      btn.disabled = true; msg.textContent = "Envoi en cours…";
+
+      const data = new FormData(form);
+      const lines = [];
+      for (const [k,v] of data.entries()) { lines.push(`${k}: ${v}`); }
+      const subject = encodeURIComponent('Pré-inscription – Assurance & Remboursement');
+      const body = encodeURIComponent(lines.join('\n'));
+      const to = 'Bcommerce.tn@gmail.com';
+
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+
+      msg.textContent = "Merci ! Votre client e‑mail va s'ouvrir.";
+      setTimeout(()=>{ btn.disabled = false; }, 1500);
+    });
+  </script></body>
+</html>
